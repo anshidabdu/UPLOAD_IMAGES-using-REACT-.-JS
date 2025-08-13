@@ -1,0 +1,25 @@
+*{
+    background-color: rgb(236, 226, 226);
+}
+
+.file-upload{
+    width: 100%;
+    text-align: center;
+    margin-top: 250px;
+}
+.upload-container{
+    padding: 20px;
+    border: 3px solid;
+    width: fit-content;
+    margin-left: 450px;
+    box-shadow: gray 1px 1px 20px ;
+    
+}
+.upload-icon img{
+    width: 50px;
+    padding: 15px;
+}
+.file-input{
+    font-size: 15px;
+    margin-left: 60px;
+}
